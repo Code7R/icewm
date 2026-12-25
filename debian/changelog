@@ -1,3 +1,9 @@
+icewm (4.2.0-1) unstable; urgency=low
+
+  * New upstream release
+
+ -- Eduard Bloch <blade@debian.org>  Fri, 25 Dec 2026 18:48:34 +0100
+
 icewm (4.1.0-1) unstable; urgency=low
 
   * New upstream release
